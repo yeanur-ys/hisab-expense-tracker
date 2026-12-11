@@ -1,0 +1,29 @@
+# Build output and caches
+.gradle/
+.kotlin/
+build/
+captures/
+.externalNativeBuild/
+.cxx/
+
+# Machine-specific settings (SDK path)
+local.properties
+
+# IDE and OS files
+.idea/
+*.iml
+.DS_Store
+
+# Built apps: publish them as GitHub Release downloads, not in the repo
+*.apk
+*.aab
+
+# Signing key: back these up privately, never publish them
+keystore.properties
+*.jks
+*.keystore
+
+# Secrets
+.env
+*.env
+google-services.json

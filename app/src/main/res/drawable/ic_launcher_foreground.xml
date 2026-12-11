@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Launcher mark: a simple wallet. 108x108 canvas, artwork kept inside the 66dp safe zone. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- top strap -->
+    <path
+        android:fillColor="@color/icon_foreground"
+        android:fillAlpha="0.55"
+        android:pathData="M39,33 H65 A4,4 0 0 1 69,37 V39 H35 V37 A4,4 0 0 1 39,33 Z" />
+    <!-- body -->
+    <path
+        android:fillColor="@color/icon_foreground"
+        android:pathData="M37,39 H71 A6,6 0 0 1 77,45 V69 A6,6 0 0 1 71,75 H37 A6,6 0 0 1 31,69 V45 A6,6 0 0 1 37,39 Z" />
+    <!-- clasp -->
+    <path
+        android:fillColor="@color/icon_background"
+        android:pathData="M62,50 H77 V64 H62 A4,4 0 0 1 58,60 V54 A4,4 0 0 1 62,50 Z" />
+    <path
+        android:fillColor="@color/icon_foreground"
+        android:pathData="M66,57 m-2.5,0 a2.5,2.5 0 1 0 5,0 a2.5,2.5 0 1 0 -5,0" />
+</vector>
